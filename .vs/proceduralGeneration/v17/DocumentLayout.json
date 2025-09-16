@@ -1,0 +1,123 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ssuyudia\\Documents\\SMK-RUS\\GAME DEV\\3D\\proceduralGeneration\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C0B48BB4-D80C-0BD5-2C2B-2F494B0450D8}|Assembly-CSharp.csproj|C:\\Users\\Ssuyudia\\Documents\\SMK-RUS\\GAME DEV\\3D\\proceduralGeneration\\assets\\script\\inventorymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0B48BB4-D80C-0BD5-2C2B-2F494B0450D8}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\inventorymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0B48BB4-D80C-0BD5-2C2B-2F494B0450D8}|Assembly-CSharp.csproj|c:\\users\\ssuyudia\\documents\\smk-rus\\game dev\\3d\\proceduralgeneration\\assets\\script\\collecttibleitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0B48BB4-D80C-0BD5-2C2B-2F494B0450D8}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\collecttibleitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0B48BB4-D80C-0BD5-2C2B-2F494B0450D8}|Assembly-CSharp.csproj|c:\\users\\ssuyudia\\documents\\smk-rus\\game dev\\3d\\proceduralgeneration\\assets\\script\\collecttable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0B48BB4-D80C-0BD5-2C2B-2F494B0450D8}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\collecttable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0B48BB4-D80C-0BD5-2C2B-2F494B0450D8}|Assembly-CSharp.csproj|C:\\Users\\Ssuyudia\\Documents\\SMK-RUS\\GAME DEV\\3D\\proceduralGeneration\\assets\\other\\scripts\\levelgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0B48BB4-D80C-0BD5-2C2B-2F494B0450D8}|Assembly-CSharp.csproj|solutionrelative:assets\\other\\scripts\\levelgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0B48BB4-D80C-0BD5-2C2B-2F494B0450D8}|Assembly-CSharp.csproj|C:\\Users\\Ssuyudia\\Documents\\SMK-RUS\\GAME DEV\\3D\\proceduralGeneration\\assets\\script\\spawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0B48BB4-D80C-0BD5-2C2B-2F494B0450D8}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\spawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0B48BB4-D80C-0BD5-2C2B-2F494B0450D8}|Assembly-CSharp.csproj|C:\\Users\\Ssuyudia\\Documents\\SMK-RUS\\GAME DEV\\3D\\proceduralGeneration\\assets\\script\\healthsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0B48BB4-D80C-0BD5-2C2B-2F494B0450D8}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\healthsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CollectTibleItem.cs",
+              "DocumentMoniker": "C:\\Users\\Ssuyudia\\Documents\\SMK-RUS\\GAME DEV\\3D\\proceduralGeneration\\Assets\\Script\\CollectTibleItem.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\CollectTibleItem.cs",
+              "ToolTip": "C:\\Users\\Ssuyudia\\Documents\\SMK-RUS\\GAME DEV\\3D\\proceduralGeneration\\Assets\\Script\\CollectTibleItem.cs",
+              "RelativeToolTip": "Assets\\Script\\CollectTibleItem.cs",
+              "ViewState": "AgIAAAUAAADAZWZmZuYTwBIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T07:01:55.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LevelGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\Ssuyudia\\Documents\\SMK-RUS\\GAME DEV\\3D\\proceduralGeneration\\Assets\\other\\Scripts\\LevelGenerator.cs",
+              "RelativeDocumentMoniker": "Assets\\other\\Scripts\\LevelGenerator.cs",
+              "ToolTip": "C:\\Users\\Ssuyudia\\Documents\\SMK-RUS\\GAME DEV\\3D\\proceduralGeneration\\Assets\\other\\Scripts\\LevelGenerator.cs",
+              "RelativeToolTip": "Assets\\other\\Scripts\\LevelGenerator.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAUwEkAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T06:46:42.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CollectTable.cs",
+              "DocumentMoniker": "C:\\Users\\Ssuyudia\\Documents\\SMK-RUS\\GAME DEV\\3D\\proceduralGeneration\\Assets\\Script\\CollectTable.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\CollectTable.cs",
+              "ToolTip": "C:\\Users\\Ssuyudia\\Documents\\SMK-RUS\\GAME DEV\\3D\\proceduralGeneration\\Assets\\Script\\CollectTable.cs",
+              "RelativeToolTip": "Assets\\Script\\CollectTable.cs",
+              "ViewState": "AgIAAAYAAAAAmZmZmRkqwAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T06:44:28.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Spawner.cs",
+              "DocumentMoniker": "C:\\Users\\Ssuyudia\\Documents\\SMK-RUS\\GAME DEV\\3D\\proceduralGeneration\\Assets\\Script\\Spawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Spawner.cs",
+              "ToolTip": "C:\\Users\\Ssuyudia\\Documents\\SMK-RUS\\GAME DEV\\3D\\proceduralGeneration\\Assets\\Script\\Spawner.cs",
+              "RelativeToolTip": "Assets\\Script\\Spawner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T06:37:03.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InventoryManager.cs",
+              "DocumentMoniker": "C:\\Users\\Ssuyudia\\Documents\\SMK-RUS\\GAME DEV\\3D\\proceduralGeneration\\Assets\\Script\\InventoryManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\InventoryManager.cs",
+              "ToolTip": "C:\\Users\\Ssuyudia\\Documents\\SMK-RUS\\GAME DEV\\3D\\proceduralGeneration\\Assets\\Script\\InventoryManager.cs",
+              "RelativeToolTip": "Assets\\Script\\InventoryManager.cs",
+              "ViewState": "AgIAABMAAAAAYGZmZmbevx8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T06:12:29.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HealthSystem.cs",
+              "DocumentMoniker": "C:\\Users\\Ssuyudia\\Documents\\SMK-RUS\\GAME DEV\\3D\\proceduralGeneration\\Assets\\Script\\HealthSystem.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\HealthSystem.cs",
+              "ToolTip": "C:\\Users\\Ssuyudia\\Documents\\SMK-RUS\\GAME DEV\\3D\\proceduralGeneration\\Assets\\Script\\HealthSystem.cs",
+              "RelativeToolTip": "Assets\\Script\\HealthSystem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T07:11:17.54Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
